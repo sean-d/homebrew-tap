@@ -1,9 +1,9 @@
 class TheDeaner < Formula
   desc "Tmux-backed command center for running coding agents side by side"
   homepage "https://github.com/sean-d/homebrew-tap"
-  url "https://github.com/sean-d/homebrew-tap/releases/download/the-deaner-v0.2.6/the-deaner-v0.2.6-aarch64-apple-darwin.tar.gz"
-  version "0.2.6"
-  sha256 "af9c2b2c4dbc82d98a26ebe5764294a4e09be9c69823c655124fcd4a1fd3ccdf"
+  url "https://github.com/sean-d/homebrew-tap/releases/download/the-deaner-v0.2.7/the-deaner-v0.2.7-aarch64-apple-darwin.tar.gz"
+  version "0.2.7"
+  sha256 "6793439a415dfb33502f1d155c672eaaf4849ddb9ed8da8eb102a7358bc99a1c"
   license "MIT"
 
   depends_on arch: :arm64
